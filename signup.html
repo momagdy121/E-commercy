@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Meta & title -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign up – Shop</title>
+    <!-- Styles & fonts -->
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+
+    <!-- ======================= NAVBAR ====================== -->
+    <nav class="header">
+      <div class="header-inner">
+        <a href="index.html" class="logo">Shop</a>
+      </div>
+    </nav>
+
+    <!-- ======================= SIGNUP FORM ====================== -->
+    <main class="wrapper auth-page">
+      <div class="auth-card">
+        <h1 class="auth-title">Sign up</h1>
+        <form id="signup-form" class="auth-form auth-form--grid">
+          <div class="form-group">
+            <label for="firstName">First name</label>
+            <input type="text" id="firstName" name="firstName" required maxlength="15" />
+            <span id="firstName-error" class="field-error"></span>
+          </div>
+          <div class="form-group">
+            <label for="lastName">Last name</label>
+            <input type="text" id="lastName" name="lastName" required maxlength="20" />
+            <span id="lastName-error" class="field-error"></span>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required />
+            <span id="email-error" class="field-error"></span>
+          </div>
+          <div class="form-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" required minlength="8" />
+            <span id="password-error" class="field-error"></span>
+          </div>
+          <div id="form-error" class="form-error form-group--full"></div>
+          <div class="form-actions form-group--full">
+            <button type="submit" id="submit-btn">Sign up</button>
+            <a href="login.html" class="btn-link">Login</a>
+          </div>
+        </form>
+      </div>
+    </main>
+
+    <!-- ======================= SCRIPTS ====================== -->
+    <script src="js/core/config.js"></script>
+    <script src="js/core/api.js"></script>
+    <script src="js/core/auth.js"></script>
+    <script src="js/pages/signup.js"></script>
+  </body>
+</html>

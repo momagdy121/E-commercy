@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Meta -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Product Details | Open Market Store</title>
+
+    <!-- ================= FONT ================= -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=SN+Pro:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+
+    <!-- ================= CSS ================= -->
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/product-details.css" />
+  </head>
+
+  <body>
+    <!-- Product detail page. Shows single product, images, add-to-cart, related products. -->
+
+    <!-- ======================= NAVBAR ====================== -->
+    <header class="header">
+      <div class="container header-inner">
+        
+        <!-- Logo -->
+        <a href="index.html" style="text-decoration: none; color: inherit;">
+          <h2 class="logo">Open Market</h2>
+        </a>
+
+        <!-- Right Side -->
+        <div class="nav-right">
+          <!-- Back to Home -->
+          <a href="index.html" class="back-link">
+            <i class="fa-solid fa-arrow-left"></i>
+            Back to Home
+          </a>
+
+          <!-- Logout -->
+          <button type="button" id="logout-btn" class="logout-btn">
+            Logout
+          </button>
+        </div>
+      </div>
+    </header>
+ <!-- ======================= PAGE HEADER ====================== -->
+    <div class="page-header">
+      <div class="container">
+       
+        <h1 class="page-title">
+          <i class="fa-solid fa-box-open"></i>
+          Product Details
+        </h1>
+         <div class="breadcrumb">
+          <a href="index.html">Home</a>
+          <i class="fa-solid fa-chevron-right"></i>
+          <a href="index.html">Products</a>
+          <i class="fa-solid fa-chevron-right"></i>
+          <span class="current">Product Details</span>
+        </div>
+      </div>
+    </div>
+    <!-- ======================= MAIN CONTENT ====================== -->
+    <main class="product-details-wrapper container">
+
+      <!-- Loading -->
+      <div id="loading" class="loading">
+        Loading product details…
+      </div>
+
+      <!-- Error Message -->
+      <div id="error-message" class="error-message hidden">
+        Product not found
+      </div>
+
+      <!-- Product Details Container -->
+      <section id="product-details-container" class="product-details-container hidden">
+        
+        <div class="product-details-grid">
+          
+          <!-- Left: Product Images -->
+          <div class="product-images-section">
+            <!-- Main Image -->
+            <div class="product-main-image">
+              <img id="main-product-image" src="" alt="Product" />
+            </div>
+            
+            <!-- Thumbnails -->
+            <div id="product-thumbnails" class="product-thumbnails">
+              <!-- Thumbnails will be rendered here -->
+            </div>
+            
+            <!-- Navigation Arrows -->
+            <button class="img-nav prev" id="prev-btn" type="button">
+              <i class="fa-solid fa-chevron-left"></i>
+            </button>
+            <button class="img-nav next" id="next-btn" type="button">
+              <i class="fa-solid fa-chevron-right"></i>
+            </button>
+          </div>
+
+          <!-- Right: Product Info -->
+          <div class="product-info-section">
+            <h1 id="product-title" class="product-details-title">Product Title</h1>
+            
+            <div id="product-category" class="product-category">
+              <!-- Category badge -->
+            </div>
+
+            <p id="product-price" class="product-details-price">$ 0</p>
+
+            <div class="product-description-section">
+              <h3>Description</h3>
+              <p id="product-description" class="product-description">
+                Product description goes here.
+              </p>
+            </div>
+
+            <button id="add-to-cart-btn" class="add-to-cart-btn">
+              <i class="fa-solid fa-cart-shopping"></i>
+              Add to Cart
+            </button>
+          </div>
+
+        </div>
+
+        <!-- Related Products Section -->
+        <div class="related-products-section">
+          <h2 class="related-products-title">Related Products</h2>
+          <div id="related-products-grid" class="related-products-grid">
+            <!-- Related products will be rendered here -->
+          </div>
+        </div>
+
+      </section>
+
+    </main>
+
+    <!-- ======================= FOOTER ====================== -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        
+        <div class="footer-content">
+          <div class="footer-logo">
+            <h3>Open Market</h3>
+            <p>Your one-stop shop for everything you need.</p>
+          </div>
+          
+          <div class="footer-links">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="#">Products</a></li>
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Contact</a></li>
+            </ul>
+          </div>
+          
+          <div class="footer-social">
+            <h4>Follow Us</h4>
+            <div class="social-icons">
+              <a href="#"><i class="fa-brands fa-facebook"></i></a>
+              <a href="#"><i class="fa-brands fa-twitter"></i></a>
+              <a href="#"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+          </div>
+          
+        </div>
+        
+        <div class="footer-bottom">
+          <p>&copy; 2025 Open Market. All rights reserved.</p>
+        </div>
+        
+      </div>
+    </footer>
+
+    <!-- ======================= SCRIPTS ====================== -->
+    <script src="js/core/config.js"></script>
+    <script src="js/core/api.js"></script>
+    <script src="js/core/auth.js"></script>
+    <script src="js/core/products.js"></script>
+    <script src="js/pages/product-details.js"></script>
+
+  </body>
+</html>

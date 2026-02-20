@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Meta -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Home | Yard Sale Store</title>
+
+    <!-- ================= FONT ================= -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=SN+Pro:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+
+    <!-- ================= CSS ================= -->
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+
+  <body>
+    <!-- Home / products listing page. Requires auth; shows search, cart, categories, product grid, pagination. -->
+
+    <!-- ======================= NAVBAR ====================== -->
+    <header class="header">
+      <div class="container header-inner">
+        
+        <!-- Logo -->
+        <h2 class="logo">Open Market</h2>
+
+        <!-- Right Side -->
+        <div class="nav-right">
+
+          <!-- Search -->
+          <div class="nav-search">
+            <input type="text" id="search-input" placeholder="Search products..." />
+            <button type="button" id="search-btn" class="search-icon-btn">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+          </div>
+
+          <!-- Cart Icon -->
+          <div class="nav-cart" id="open-cart-btn">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span id="cart-count" class="cart-count">0</span>
+          </div>
+
+          <!-- Logout -->
+          <button type="button" id="logout-btn" class="logout-btn">
+            Logout
+          </button>
+
+        </div>
+      </div>
+    </header>
+
+    <!-- ======================= CART SIDEBAR ====================== -->
+    <div id="cart-sidebar" class="cart-sidebar">
+      <div class="cart-sidebar-header">
+        <button id="close-cart" class="close-cart-btn">
+          <i class="fa-solid fa-arrow-left"></i>
+        </button>
+        <h3>Shopping Cart</h3>
+      </div>
+
+      <div class="cart-sidebar-body">
+        <p id="cart-empty-msg" class="cart-empty-msg">Add a product into the Shopping Cart</p>
+        <ul id="cart-items-list" class="cart-items-list"></ul>
+      </div>
+
+      <div class="cart-sidebar-footer">
+        <div class="cart-total-row">
+          <span class="cart-total-label">Total</span>
+          <span id="cart-sidebar-total" class="cart-total-value">$0</span>
+        </div>
+        <button id="checkout-btn" class="checkout-btn">Checkout</button>
+      </div>
+    </div>
+
+    <!-- Cart Overlay -->
+    <div id="cart-overlay" class="cart-overlay"></div>
+
+    <!-- ======================== HERO ======================== -->
+    <section class="hero">
+      <div class="container hero-inner">
+        
+        <div class="hero-content">
+          <h1 class="hero-title">Open Market Store</h1>
+          
+          <div class="hero-categories">
+            <button class="hero-cat active">All</button>
+            <button class="hero-cat">Clothes</button>
+            <button class="hero-cat">Electronics</button>
+            <button class="hero-cat">Furnitures</button>
+            <button class="hero-cat">Shoes</button>
+            <button class="hero-cat">Others</button>
+          </div>
+        </div>
+
+        <img 
+          src="./images/headphone.png" 
+          alt="headphones for background"
+          class="hero-image"
+          loading="lazy"
+        />
+        
+      </div>
+    </section>
+
+    <!-- ====================== PRODUCTS ====================== -->
+     <h1 class="productTitle">All Products</h1>
+    <main class="wrapper container">
+
+      <section class="products-area">
+
+        <!-- Loading -->
+        <div id="loading" class="loading">
+          Loading products…
+        </div>
+
+        <!-- No Results -->
+        <div id="no-results" class="no-results hidden">
+          <p class="no-results-title">No results found</p>
+          <p class="no-results-text">Please try again.</p>
+        </div>
+
+        <!-- Product Grid -->
+        <div id="product-grid" class="product-grid"></div>
+
+        <!-- Pagination -->
+        <div id="pagination" class="pagination"></div>
+
+      </section>
+
+    </main>
+
+     <!-- ======================= FOOTER ====================== -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        
+        <div class="footer-content">
+          <div class="footer-logo">
+            <h3>Open Market</h3>
+            <p>Your one-stop shop for everything you need.</p>
+          </div>
+          
+          <div class="footer-links">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#">Home</a></li>
+              <li><a href="#">Products</a></li>
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Contact</a></li>
+            </ul>
+          </div>
+          
+          <div class="footer-social">
+            <h4>Follow Us</h4>
+            <div class="social-icons">
+              <a href="#"><i class="fa-brands fa-facebook"></i></a>
+              <a href="#"><i class="fa-brands fa-twitter"></i></a>
+              <a href="#"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+          </div>
+          
+        </div>
+        
+        <div class="footer-bottom">
+          <p>&copy; 2025 Open Market. All rights reserved.</p>
+        </div>
+        
+      </div>
+    </footer>
+
+    <!-- ======================= SCRIPTS ====================== -->
+    <script src="js/core/config.js"></script>
+    <script src="js/core/api.js"></script>
+    <script src="js/core/auth.js"></script>
+    <script src="js/core/products.js"></script>
+    <script src="js/pages/main.js"></script>
+
+  </body>
+</html>
